@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GPT-4o · 复刻</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+          <a class="logo" href="#">
+          <!-- simple inline SVG logo -->
+          <svg width="36" height="36" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+            <rect width="24" height="24" rx="6" fill="#0ea5a4"></rect>
+            <path d="M6 12h12" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span class="brand">AI/ML API 复刻</span>
+        </a>
+        <nav class="nav">
+          <a href="#">产品</a>
+          <a href="#">定价</a>
+          <a href="#">文档</a>
+          <a href="#">企业</a>
+        </nav>
+        <div class="actions">
+          <a class="login" href="#">登录</a>
+          <a class="btn primary" href="#">开始使用</a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <a href="#">Product</a>
+        <a href="#">Pricing</a>
+        <a href="#">Docs</a>
+        <a href="#">Enterprise</a>
+        <a class="btn primary" href="#">Get started</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>gpt-4o — 更快、更灵活的多模态大模型</h1>
+            <p class="lead">在一个统一的 API 下访问强大的对话与生成能力。构建对话、嵌入、图像生成与实时应用。</p>
+            <div class="hero-ctas">
+              <a class="btn primary large" href="#">开始使用 — 免费试用</a>
+              <a class="btn ghost large" href="#">查看文档</a>
+            </div>
+            <div class="trust">
+              <span>受以下公司信赖</span>
+              <div class="logos">
+                <div class="logo-pill">Acme</div>
+                <div class="logo-pill">Orbit</div>
+                <div class="logo-pill">Nimbus</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="false">
+            <div class="visual-blob" aria-hidden="true"></div>
+            <div class="card preview code-card">
+              <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <button class="copy-btn" id="copyBtn" aria-label="Copy example">复制</button>
+              </div>
+              <pre id="codeSample"><code>// Example request
+curl https://api.example.com/v1/generate -H "Authorization: Bearer $API_KEY"
+{"input":"Hello world","modal":"text"}</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing removed for internal deployment -->
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> AI/ML API 复刻</div>
+        <nav class="foot-links">
+          <a href="#">隐私</a>
+          <a href="#">条款</a>
+          <a href="#">联系我们</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
+

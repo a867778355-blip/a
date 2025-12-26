@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40" role="img" aria-label="logo">
+  <rect width="40" height="40" rx="8" fill="#0ea5a4"/>
+  <g transform="translate(48,24)" fill="#fff" font-family="Inter, sans-serif" font-weight="700" font-size="14">
+    <text x="0" y="0">aimlapi</text>
+  </g>
+</svg>
+
+

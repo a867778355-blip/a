@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Playground · Replica</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="light">
+    <div class="pg-root">
+      <aside class="pg-sidebar">
+        <div class="pg-brand">
+          <img src="assets/logo.svg" alt="logo" class="pg-logo"/>
+        </div>
+        <nav class="pg-nav">
+          <a class="active" href="#">演示</a>
+          <a href="#">API 密钥</a>
+          <a href="#">使用情况</a>
+        </nav>
+        <div class="pg-quicklinks">
+          <a href="#">文档</a>
+          <a href="#">模型库</a>
+          <a href="#">帮助中心</a>
+        </div>
+      </aside>
+
+      <main class="pg-main">
+        <header class="pg-topbar">
+          <div class="pg-tabs">
+            <button type="button" class="tab">聊天</button>
+            <button type="button" class="tab active">代码</button>
+            <button type="button" class="tab">图片</button>
+            <button type="button" class="tab">视频</button>
+            <button type="button" class="tab">音乐</button>
+            <button type="button" class="tab">更多</button>
+          </div>
+          <div class="pg-top-controls">
+            <button id="clearBtn" class="ctrl">清空</button>
+            <button id="saveSessionBtn" class="ctrl">保存会话</button>
+            <button id="exportBtn" class="ctrl">导出</button>
+            <button id="codeToggle" class="ctrl active">代码</button>
+          </div>
+        </header>
+
+        <section class="pg-canvas" id="canvas">
+          <div class="session-label"><span class="dot"></span> Claude 4.5 Opus</div>
+
+          <div class="conversation" id="conversation">
+            <!-- messages will be appended here -->
+          </div>
+
+          <div class="presets" id="presets">
+            <button class="preset" data-send="true">在 Java 中，定义一个名为 Dog 的类</button>
+            <button class="preset" data-send="true">在 Python 中，编写一个函数以反转字符串</button>
+            <button class="preset" data-send="true">在 C# 中，输出当前日期和时间</button>
+          </div>
+
+          <div class="session-list" id="sessionList" aria-live="polite">
+            <label style="font-weight:600;margin-top:8px;display:block">已保存会话</label>
+            <div id="savedSessions"></div>
+          </div>
+
+          <div class="composer">
+            <div class="composer-top" style="display:flex;gap:8px;align-items:center;">
+              <input type="file" id="fileAttach" accept="image/*" style="display:none"/>
+              <button id="attachBtn" class="ctrl" title="Attach">附加</button>
+              <div id="attachPreview" style="min-width:40px;"></div>
+            </div>
+            <textarea id="promptInput" placeholder="在此输入你的提示"></textarea>
+            <div style="display:flex;gap:8px;align-items:center;">
+              <button id="sendBtn" class="send" aria-label="发送">➤</button>
+              <button id="stopBtn" class="ctrl" title="停止" style="display:none">停止</button>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <aside class="pg-right">
+        <div class="panel">
+          <h4>模型</h4>
+          <select id="modelSelect">
+            <option>Claude 4.5 Opus</option>
+            <option>gpt-4o</option>
+            <option>gpt-4o-mini</option>
+          </select>
+
+          <h4>参数</h4>
+          <label class="range-label">最大令牌数</label>
+          <input type="range" id="maxTokens" min="0" max="64000" value="64000" />
+          <div class="range-footer">
+            <span id="tokenValue">自动</span>
+          </div>
+
+          <div class="advanced-settings" style="margin-top:12px">
+            <button id="advToggle" class="ctrl">高级设置 ▾</button>
+            <div id="advPanel" style="display:none;margin-top:10px">
+              <label class="range-label">Temperature <span id="tempValue">0.2</span></label>
+              <input type="range" id="temperature" min="0" max="1" step="0.05" value="0.2" />
+            </div>
+          </div>
+        </div>
+
+        <div class="support-card">
+          <h5>AI/ML API 支持</h5>
+          <p>7x24 可用<br/>点击，我们会回答你的所有问题！</p>
+        </div>
+      </aside>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
+
